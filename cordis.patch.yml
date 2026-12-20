@@ -1,0 +1,5 @@
+# Applied as an extra Cordis layer when a profile lists this bundle.
+# The row references the package by name so Node resolves the installed code.
+- insert:
+    - id: ppt
+      name: dsh-plugin-ppt
