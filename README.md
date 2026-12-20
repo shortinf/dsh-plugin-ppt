@@ -111,10 +111,12 @@ Design choices:
 
 ```sh
 npm install
-npm test          # 41 node:test cases (renderer, reader, tools, bridge, preview, skill)
+npm test          # generates assets/sample-scene.png if missing, then runs 41 node:test cases
 npm run smoke     # render examples/demo-deck.json to .out/demo.pptx
-npm pack          # runs scripts/check-files.js, then builds dsh-plugin-ppt-0.1.0.tgz
+npm pack          # generates the sample asset, runs scripts/check-files.js, builds the tarball
 ```
+
+The demo image `assets/sample-scene.png` is not committed as a binary; `scripts/generate-sample-asset.js` draws it procedurally (pure Node, no dependencies) before tests, smoke runs and packing.
 
 ## Known limitations
 
