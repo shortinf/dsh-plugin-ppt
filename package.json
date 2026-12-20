@@ -21,9 +21,10 @@
     "LICENSE"
   ],
   "scripts": {
+    "pretest": "node scripts/generate-sample-asset.js",
     "test": "node --test test/*.test.js",
-    "smoke": "node scripts/smoke.js",
-    "prepack": "node scripts/check-files.js"
+    "smoke": "node scripts/generate-sample-asset.js && node scripts/smoke.js",
+    "prepack": "node scripts/generate-sample-asset.js && node scripts/check-files.js"
   },
   "engines": {
     "node": ">=22",
